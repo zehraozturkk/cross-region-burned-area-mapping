@@ -1,0 +1,17 @@
+# Veri hattı (src/hazirla.py)
+numpy
+pandas
+pyarrow
+h5py
+hdf5plugin
+matplotlib
+huggingface_hub
+# Modeller ve analiz (notebooks/02–04)
+scipy
+scikit-learn
+lightgbm
+xgboost
+torch
+# Yalnızca 03_C4 / 03_B8_gorsel (Türkiye görselleri)
+rasterio
+geopandas

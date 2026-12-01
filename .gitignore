@@ -1,0 +1,23 @@
+# Veri ve üretilen çıktılar (Drive'da duruyor, repoya girmez)
+data/
+outputs/
+work/
+*.parquet
+*.h5
+*.hdf5
+*.pt
+*.joblib
+*.pkl
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Sistem / editör
+.DS_Store
+.vscode/
+.idea/
